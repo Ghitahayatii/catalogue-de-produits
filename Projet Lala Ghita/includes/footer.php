@@ -2,7 +2,7 @@
     
     <div class="container">
         <div class="attribution animate-on-scroll">
-            <p><i class="fas fa-paint-brush me-2"></i>Ce projet est réalisé par <strong> Hossam khouy</strong> et <strong> Anas karoumi</strong> </p>
+            <p><i class="fas fa-paint-brush me-2"></i>Ce projet est réalisé par <strong> Miss Lala Ghita</strong>  </p>
         </div>
     </div>
 
